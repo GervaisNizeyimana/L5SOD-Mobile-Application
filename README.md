@@ -1,4 +1,3 @@
 # L5SOD-Mobile-Application
-# Please choose a branch you want
-# see the content you've studied
-# Clone the repository or download zipped 
+# Every body make sure you're in a group
+# Check all group members and make sure you are included
